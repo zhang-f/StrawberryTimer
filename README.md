@@ -1,4 +1,4 @@
-# 🍓 草莓计时（免 Xcode 版）
+# 🍓 草莓计时
 
 只需要 Apple「命令行工具」（装过 Homebrew 的 Mac 一般已经有了），不用装 Xcode。需要 macOS 14 或更新。
 
